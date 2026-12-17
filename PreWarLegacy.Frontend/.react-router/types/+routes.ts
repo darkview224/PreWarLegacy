@@ -23,6 +23,9 @@ type Pages = {
   "/decks": {
     params: {};
   };
+  "/leagues": {
+    params: {};
+  };
   "/content": {
     params: {};
   };
@@ -37,11 +40,11 @@ type Pages = {
 type RouteFiles = {
   "root.tsx": {
     id: "root";
-    page: "/" | "/rules" | "/cards" | "/decks" | "/content" | "/faq" | "/contact";
+    page: "/" | "/rules" | "/cards" | "/decks" | "/leagues" | "/content" | "/faq" | "/contact";
   };
   "routes/layout.tsx": {
     id: "routes/layout";
-    page: "/" | "/rules" | "/cards" | "/decks" | "/content" | "/faq" | "/contact";
+    page: "/" | "/rules" | "/cards" | "/decks" | "/leagues" | "/content" | "/faq" | "/contact";
   };
   "routes/home.tsx": {
     id: "routes/home";
@@ -58,6 +61,10 @@ type RouteFiles = {
   "routes/decks.tsx": {
     id: "routes/decks";
     page: "/decks";
+  };
+  "routes/leagues.tsx": {
+    id: "routes/leagues";
+    page: "/leagues";
   };
   "routes/content.tsx": {
     id: "routes/content";
@@ -80,6 +87,7 @@ type RouteModules = {
   "routes/rules": typeof import("./app/routes/rules.tsx");
   "routes/cards": typeof import("./app/routes/cards.tsx");
   "routes/decks": typeof import("./app/routes/decks.tsx");
+  "routes/leagues": typeof import("./app/routes/leagues.tsx");
   "routes/content": typeof import("./app/routes/content.tsx");
   "routes/faq": typeof import("./app/routes/faq.tsx");
   "routes/contact": typeof import("./app/routes/contact.tsx");
