@@ -104,16 +104,18 @@ export default function Leagues() {
       <ol className="list-decimal sectionText sectionList space-y-2">
         <li>If you have concerns about misconduct, contact the TO by DM on Discord.</li>
         <li>
-          If a player demonstrates a loop (MTR 4.4), it is treated as if they had done so in a tournament. A player who
-          demonstrates a loop only needs to show enough iterations to prove that a win is viable. The opponent ought to concede
-          to a viable win that they cannot stop. A player who forces their opponent to “click through it” in hopes of running
-          them out of time is considered to be stalling.
+          If a player demonstrates a loop (MTR 4.4), it works as in a tournament: they perform it once, then state how many
+          times they would repeat it. They do not need to perform any further iterations. The opponent ought to concede to a
+          viable win that they cannot stop. A player who forces their opponent to “click through it” in hopes of running them
+          out of time is considered to be stalling.
           <p className="listExample">
-            <strong>Example A:</strong> A player activates Auriok Salvagers to return Lion’s Eye Diamond to their hand, then
-            casts and activates the Diamond. They have functionally demonstrated their loop, and can repeat it as many times as
-            they wish. They also have a Walking Ballista. They demonstrate growing it and using it to target their opponent,
-            and indicate they would repeat this until they win. The opponent ought to concede immediately if they cannot stop
-            this.
+            <strong>Example A:</strong> A player activates Lion’s Eye Diamond to produce three mana, uses 2 to activate Auriok
+            Salvagers to return Diamond to their hand, and then casts the Diamond. They have functionally demonstrated their
+            loop, and can repeat it as many times as they wish, yielding 1 extra mana each time. They also have a Walking
+            Ballista. They indicate they will use the arbitrarily large amount of mana from the loop to activate the first
+            ability of the Ballista a very large number of times, and then the second ability targeting their opponent
+            repeatedly until their life total is reduced to zero. The opponent ought to concede immediately if they cannot
+            stop this.
           </p>
           <p className="listExample">
             <strong>Example B:</strong> As in Example A, a player uses Salvagers and Diamond to demonstrate a loop. Instead of
