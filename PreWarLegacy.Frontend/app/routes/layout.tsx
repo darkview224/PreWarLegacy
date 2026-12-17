@@ -20,11 +20,9 @@ export default function Layout() {
           <NavLink to="/content" className="navLink" onClick={closeNav}>Content</NavLink>
           <NavLink to="/faq" className="navLink" onClick={closeNav}>FAQ</NavLink>
           <NavLink to="/contact" className="navLink" onClick={closeNav}>Contact</NavLink>
-          <button>
-            <a href="https://discord.gg/d94t5dS" target="_blank">
-              <img src="/Discord-Logo-Black.png" style={{height: '20px', width: 'auto'}}alt="Discord" />
-            </a>
-          </button>
+          <a href="https://discord.gg/d94t5dS" target="_blank" rel="noopener noreferrer" className="navLink discordButton" onClick={closeNav}>
+            Discord
+          </a>
         </nav>
       </div>
 

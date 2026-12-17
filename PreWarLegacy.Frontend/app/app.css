@@ -95,20 +95,18 @@
     text-shadow: 0 0 50px #c0873a;
   }
 
-  .navBar img{
-    align-self: center;
-    font-size: 1.5rem;
-    text-decoration: none;
-    cursor: pointer;
-    transition: 0.2s;
-    background: none;
-    border: none;
+  /* Discord link: an outlined button in the nav's own type, sized with it. */
+  .navBar .discordButton {
+    border: 1px solid #c0873a;
+    border-radius: 6px;
+    padding: 0.1em 0.6em;
   }
 
-  .navBar img:hover {
-    transform: translateY(-4px);
-    transition: 0.2s;
-    filter: drop-shadow(0 0 1px #00000067)
+  .navBar .discordButton:hover {
+    background-color: #c0873a;
+    color: rgb(242, 242, 242);
+    text-decoration: none;
+    text-shadow: none;
   }
 
   .sectionHeader{
@@ -120,6 +118,11 @@
     text-align: left;
     padding-left: 100px;
     padding-right: 100px;
+  }
+
+  /* Numbered lists: indent so the numbers sit inside the text margin. */
+  .sectionText.sectionList {
+    padding-left: calc(100px + 1em);
   }
 
   .sectionSubheading {
@@ -498,7 +501,7 @@
   /* Keep the desktop nav on one line as the window narrows: the logo and
      Discord button must not shrink, so spacing and type size give way instead. */
   .logo,
-  .navLinks button {
+  .navLinks .discordButton {
     flex-shrink: 0;
     white-space: nowrap;
   }
@@ -583,7 +586,6 @@
       display: flex;
     }
     
-    .navLinks button,
     .navLinks .navLink {
       font-size: 1.2rem;
       padding: 12px 0;
@@ -592,8 +594,16 @@
       text-align: left;
     }
 
-    .navLinks button:last-child {
-      border-bottom: none;
+    .navLinks .discordButton {
+      width: auto;
+      align-self: flex-start;
+      border: 1px solid #c0873a;
+      padding: 6px 18px;
+      margin: 12px 0 4px;
+    }
+
+    .sectionText.sectionList {
+      padding-left: calc(20px + 1em);
     }
 
     .logo{

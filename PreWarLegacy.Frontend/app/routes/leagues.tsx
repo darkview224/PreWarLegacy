@@ -57,7 +57,7 @@ export default function Leagues() {
 
       <br></br>
       <h3 id="how-it-works" className="sectionText sectionSubheading">How it works</h3>
-      <ol className="list-decimal sectionText space-y-2">
+      <ol className="list-decimal sectionText sectionList space-y-2">
         <li>
           In the <a href={discordUrl} target="_blank">Prewar Magic Discord server</a>, use <strong>Channels &amp; Roles</strong> to
           assign yourself your league’s role. This makes sure you’re notified when someone is looking for an opponent.
@@ -84,7 +84,7 @@ export default function Leagues() {
 
       <br></br>
       <h3 id="scoring" className="sectionText sectionSubheading">Scoring, cuts, and championships</h3>
-      <ol className="list-decimal sectionText space-y-2">
+      <ol className="list-decimal sectionText sectionList space-y-2">
         <li>
           At the end of the month, the top players advance to a single-elimination playoff. If 16 or fewer players completed a
           match, it’s a top-4 cut. If more, it’s a top-8 cut.
@@ -101,8 +101,8 @@ export default function Leagues() {
 
       <br></br>
       <h3 id="issues" className="sectionText sectionSubheading">Issues and edge cases</h3>
-      <ol className="list-decimal sectionText space-y-2">
-        <li>If you have concerns about misconduct or sportsmanship, contact the TO by DM on Discord.</li>
+      <ol className="list-decimal sectionText sectionList space-y-2">
+        <li>If you have concerns about misconduct, contact the TO by DM on Discord.</li>
         <li>
           Demonstrating a loop is sufficient, as it would be in a tournament. Don’t force your opponent to “click through” it
           in hopes of running out their clock. For example, if someone activates Auriok Salvagers to return Lion’s Eye Diamond
