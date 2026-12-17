@@ -52,7 +52,7 @@ export default function Leagues() {
       </p>
       <br></br>
       <p className="sectionText">
-        So what are you waiting for? <a href={gatherlingUrl} target="_blank">Sign up at Gatherling today!</a>
+        So what are you waiting for? Sign up today!
       </p>
 
       <br></br>
