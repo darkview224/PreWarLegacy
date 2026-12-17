@@ -102,7 +102,7 @@ export default function Leagues() {
       <br></br>
       <h3 id="issues" className="sectionText sectionSubheading">Issues and edge cases</h3>
       <ol className="list-decimal sectionText sectionList space-y-2">
-        <li>If you have concerns about misconduct, contact the TO by DM on Discord.</li>
+        <li>If you have questions or concerns about rules, misconduct, or other items, contact the TO by DM on Discord.</li>
         <li>
           If a player demonstrates a loop (MTR 4.4), it works as in a tournament: they perform it once, then state how many
           times they would repeat it. They do not need to perform any further iterations. If the loop will result in a player winning the game (either directly, or indirectly by another clearly demonstrable action), and their opponent has no
