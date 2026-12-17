@@ -104,14 +104,29 @@ export default function Leagues() {
       <ol className="list-decimal sectionText sectionList space-y-2">
         <li>If you have concerns about misconduct, contact the TO by DM on Discord.</li>
         <li>
-          Demonstrating a loop is sufficient, as it would be in a tournament. Don’t force your opponent to “click through” it
-          in hopes of running out their clock. For example, if someone activates Auriok Salvagers to return Lion’s Eye Diamond
-          to their hand, then casts and activates the Diamond, treat it as if they had repeated this as many times as they wish.
+          If a player demonstrates a loop, it is treated as if they had done so in a tournament (MTR 4.4). A player who
+          demonstrates a loop only needs to show enough iterations to prove that a win is viable. The opponent ought to concede
+          to a viable win that they cannot stop. A player who forces their opponent to “click through it” in hopes of running
+          them out of time is considered to be stalling (IPG 4.7).
+          <p className="listExample">
+            <strong>Example A:</strong> A player activates Auriok Salvagers to return Lion’s Eye Diamond to their hand, then
+            casts and activates the Diamond. They have functionally demonstrated their loop, and can repeat it as many times as
+            they wish. They also have a Walking Ballista. They demonstrate growing it and using it to target their opponent,
+            and indicate they would repeat this until they win. The opponent ought to concede immediately if they cannot stop
+            this.
+          </p>
+          <p className="listExample">
+            <strong>Example B:</strong> As in Example A, a player uses Salvagers and Diamond to demonstrate a loop. Instead of
+            a Ballista, they have a Monastery Mentor, which creates a Monk token with each iteration. The player indicates they
+            would create a very large number of tokens and win in combat on their following turn. The opponent ought to concede
+            at that turn’s combat damage step if they have no way to stop those tokens from dealing lethal damage. If they do
+            (such as casting Supreme Verdict before then), play continues.
+          </p>
         </li>
         <li>
-          Scouting is prohibited. If you have advance knowledge of your opponent’s deck, you must, before the match begins,
-          (a) tell them, and (b) offer them the choice of finding a different opponent, or playing on with both of you
-          revealing your deck lists.
+          Scouting is prohibited during league rounds. If you have advance knowledge of your opponent’s deck, you must tell
+          them before the match begins, and offer them the choice of declining the match or having you both reveal your deck
+          lists to each other before playing. Not doing so is considered cheating.
         </li>
       </ol>
     </section>

@@ -95,18 +95,21 @@
     text-shadow: 0 0 50px #c0873a;
   }
 
-  /* Discord link: an outlined button in the nav's own type, sized with it. */
+  /* Discord link: the logo glyph alone on desktop, sized with the nav text and
+     coloured like it; the phone menu adds a text label. */
   .navBar .discordButton {
-    border: 1px solid #c0873a;
-    border-radius: 6px;
-    padding: 0.1em 0.6em;
+    gap: 0.4em;
   }
 
-  .navBar .discordButton:hover {
-    background-color: #c0873a;
-    color: rgb(242, 242, 242);
-    text-decoration: none;
-    text-shadow: none;
+  .discordIcon {
+    width: 1.15em;
+    height: 1.15em;
+    fill: currentColor;
+    flex-shrink: 0;
+  }
+
+  .discordLabel {
+    display: none;
   }
 
   .sectionHeader{
@@ -123,6 +126,12 @@
   /* Numbered lists: indent so the numbers sit inside the text margin. */
   .sectionText.sectionList {
     padding-left: calc(100px + 1em);
+  }
+
+  /* Worked examples inset beneath a list item. */
+  .listExample {
+    margin-top: 0.5em;
+    margin-left: 1.5em;
   }
 
   .sectionSubheading {
@@ -595,11 +604,11 @@
     }
 
     .navLinks .discordButton {
-      width: auto;
-      align-self: flex-start;
-      border: 1px solid #c0873a;
-      padding: 6px 18px;
-      margin: 12px 0 4px;
+      border-bottom: none;
+    }
+
+    .discordLabel {
+      display: inline;
     }
 
     .sectionText.sectionList {
