@@ -1,4 +1,5 @@
 import type { Route } from "./+types/faq";
+import { Link } from "react-router";
 
 import "../Faq.css";
 
@@ -129,16 +130,16 @@ const faqs: Faq[] = [
     plainAnswer:
       "Prewar can be played anywhere you can play Magic with the full card pool available. This obviously " +
       "includes the physical tabletop card-game and Magic: the Gathering Online (MTGO); but also includes " +
-      "several unofficial play test clients. It does not include Arena. The official Discord server hosts " +
-      "MTGO leagues run with the support of Gatherling, and will be glad to support webcam and other " +
-      "leagues with sufficient interest.",
+      "several unofficial play test clients. It does not include Arena. The Prewar Discord server hosts " +
+      "leagues run with the support of Gatherling, and will be glad to support other events with " +
+      "sufficient interest.",
     answer: (
       <p>
         Prewar can be played anywhere you can play Magic with the full card pool available. This obviously
         includes the physical tabletop card-game and Magic: the Gathering Online (MTGO); but also includes
-        several unofficial play test clients. It does not include Arena. The official Discord server hosts
-        MTGO leagues run with the support of Gatherling, and will be glad to support webcam and other
-        leagues with sufficient interest.
+        several unofficial play test clients. It does not include Arena. The Prewar Discord server hosts{" "}
+        <Link to="/leagues">leagues</Link> run with the support of Gatherling, and will be glad to support other
+        events with sufficient interest.
       </p>
     ),
   },
