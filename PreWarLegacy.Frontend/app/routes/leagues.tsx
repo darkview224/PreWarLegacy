@@ -6,7 +6,7 @@ const gatherlingUrl = "https://gatherling.com/";
 
 export function meta({}: Route.MetaArgs) {
   const title = "Leagues – Prewar Magic";
-  const description = "Prewar Discord Leagues: open-matchmaking online leagues with up to six matches a month, a monthly single-elimination playoff, and no entry fee.";
+  const description = "Prewar Discord Leagues: open-matchmaking online leagues with up to six matches a month, and a single-elimination playoff.";
   const url = "https://prewarmagic.com/leagues";
   const image = "https://prewarmagic.com/iconicCards_1200.png";
 
