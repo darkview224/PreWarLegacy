@@ -244,8 +244,7 @@ export default function Content() {
               <span className="content-item-meta">Channel active since 2009</span>
               <p>
                 The Everyday Eternal host&rsquo;s personal channel &ndash; Legacy Challenge and league footage, mostly
-                piloting Elves, plus brews and commentary. Excludes his Legacy Premier League and Beijing Orlov Legacy
-                coverage, both listed separately under Tournament coverage.
+                piloting Elves, plus brews and commentary. 
               </p>
               <ul className="content-sublist">
                 <li>
@@ -263,8 +262,7 @@ export default function Content() {
               <span className="content-item-meta">Channel launched Dec 2018</span>
               <p>
                 Coval&rsquo;s channel launched mid-window and plays across Legacy, Vintage, Modern, and Pauper; the
-                clips below are its Legacy content from the period. A couple open on Legacy and drift into a bonus
-                round of something else &ndash; skip ahead once it turns.
+                clips below are its Legacy content from the period, occasionally with other formats mixed in.
               </p>
               <ul className="content-sublist">
                 <li>
