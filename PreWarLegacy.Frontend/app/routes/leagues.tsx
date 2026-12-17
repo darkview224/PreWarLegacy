@@ -109,8 +109,8 @@ export default function Leagues() {
           viable win that they cannot stop. A player who forces their opponent to “click through it” in hopes of running them
           out of time is considered to be stalling.
           <p className="listExample">
-            <strong>Example A:</strong> A player activates Lion’s Eye Diamond to produce three mana, uses 2 to activate Auriok
-            Salvagers to return Diamond to their hand, and then casts the Diamond. They have functionally demonstrated their
+            <strong>Example A:</strong> A player activates Lion’s Eye Diamond to produce 3 white mana, uses 2 to activate
+            Auriok Salvagers to return the Diamond to their hand, and then casts the Diamond. They have functionally demonstrated their
             loop, and can repeat it as many times as they wish, yielding 1 extra mana each time. They also have a Walking
             Ballista. They indicate they will use the arbitrarily large amount of mana from the loop to activate the first
             ability of the Ballista a very large number of times, and then the second ability targeting their opponent
