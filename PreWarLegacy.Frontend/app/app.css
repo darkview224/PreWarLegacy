@@ -112,6 +112,11 @@
     display: none;
   }
 
+  /* Discord's brand rules allow the logo only in Blurple, black or white. */
+  .navBar .discordButton:hover .discordIcon {
+    fill: #5865F2;
+  }
+
   .sectionHeader{
     font-size: 3rem;
   }

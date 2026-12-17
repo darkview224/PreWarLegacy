@@ -104,10 +104,10 @@ export default function Leagues() {
       <ol className="list-decimal sectionText sectionList space-y-2">
         <li>If you have concerns about misconduct, contact the TO by DM on Discord.</li>
         <li>
-          If a player demonstrates a loop, it is treated as if they had done so in a tournament (MTR 4.4). A player who
+          If a player demonstrates a loop (MTR 4.4), it is treated as if they had done so in a tournament. A player who
           demonstrates a loop only needs to show enough iterations to prove that a win is viable. The opponent ought to concede
           to a viable win that they cannot stop. A player who forces their opponent to “click through it” in hopes of running
-          them out of time is considered to be stalling (IPG 4.7).
+          them out of time is considered to be stalling.
           <p className="listExample">
             <strong>Example A:</strong> A player activates Auriok Salvagers to return Lion’s Eye Diamond to their hand, then
             casts and activates the Diamond. They have functionally demonstrated their loop, and can repeat it as many times as
