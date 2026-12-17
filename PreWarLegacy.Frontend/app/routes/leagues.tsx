@@ -105,9 +105,10 @@ export default function Leagues() {
         <li>If you have concerns about misconduct, contact the TO by DM on Discord.</li>
         <li>
           If a player demonstrates a loop (MTR 4.4), it works as in a tournament: they perform it once, then state how many
-          times they would repeat it. They do not need to perform any further iterations. The opponent ought to concede to a
-          viable win that they cannot stop. A player who forces their opponent to “click through it” in hopes of running them
-          out of time is considered to be stalling.
+          times they would repeat it. They do not need to perform any further iterations. If a player shows that their loop
+          will win the game (either directly, or indirectly by another clearly demonstrable action), and the opponent has no
+          way to stop it, the opponent ought to concede. An opponent who refuses, forcing the player to “click through” the
+          loop in hopes of running them out of time, is considered to be stalling.
           <p className="listExample">
             <strong>Example A:</strong> A player activates Lion’s Eye Diamond to produce 3 white mana, uses 2 to activate
             Auriok Salvagers to return the Diamond to their hand, and then casts the Diamond. They have functionally demonstrated their
