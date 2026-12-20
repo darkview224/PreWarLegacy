@@ -161,7 +161,7 @@ export default function Content() {
               <h4 className="content-item-title">
                 <a href="https://podcasts.apple.com/us/podcast/the-dead-format-podcast/id1408349410" target="_blank">The Dead Format Podcast</a>
               </h4>
-              <p>Thomas Smiley and Ian McKeown&rsquo;s Legacy-focused show, launched just as the Prewar period began and ended with it.</p>
+              <p>Thomas Smiley and Ian McKeown&rsquo;s Legacy-focused show, launched just as the Prewar period began.</p>
             </div>
 
             <div className="content-item">
@@ -253,7 +253,7 @@ export default function Content() {
             <div className="content-item">
               <h4 className="content-item-title">Brian Coval (BoshNRoll)</h4>
               <p>
-                Coval&rsquo;s channel launched in December 2018, partway through the period, and plays across Legacy, Vintage, Modern, and Pauper; the
+                Coval&rsquo;s channel launched in December 2018 and plays across Legacy, Vintage, Modern, and Pauper. The
                 clips below are its Legacy content from the period, occasionally with other formats mixed in.
               </p>
               <ul className="content-sublist">
