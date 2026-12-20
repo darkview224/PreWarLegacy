@@ -31,7 +31,8 @@ export default function Content() {
         Content
       </h2>
       <p className="sectionText">
-        A growing collection of period video, podcasts, and articles that bring the Prewar format to life.
+        A growing collection of video, podcasts, and articles from the Prewar period (July 6, 2018 &ndash; April 26, 2019)
+        that bring the format to life.
       </p>
 
       <div className="content-accordion">
@@ -132,15 +133,13 @@ export default function Content() {
           </summary>
           <div className="content-accordion-answer">
             <p className="content-intro">
-              The Prewar period saw an explosion in Legacy-focused podcasting. Each of the following podcasts was
-              content worth listening to during the historic Prewar period (6-July-2018 and 26-April-2019).
+              The Prewar period saw an explosion in Legacy-focused podcasting.
             </p>
 
             <div className="content-item">
               <h4 className="content-item-title">
                 <a href="https://www.hipstersofthecoast.com/leaving-a-legacy/" target="_blank">Leaving a Legacy</a>
               </h4>
-              <span className="content-item-meta">Active throughout the Prewar window</span>
               <p>Pat Euglow and Jerry Mee&rsquo;s weekly Hipsters of the Coast show &ndash; a definitive pillar of the community during the entire Prewar period and beyond.</p>
             </div>
 
@@ -148,7 +147,6 @@ export default function Content() {
               <h4 className="content-item-title">
                 <a href="https://everyday-eternal.com/" target="_blank">Everyday Eternal</a>
               </h4>
-              <span className="content-item-meta">Active throughout the Prewar window</span>
               <p>Magic&rsquo;s oldest Legacy podcast, then hosted by Julian Knab, Bob Huang, and Matt Pavlic: event results and metagame breakdowns from format veterans.</p>
             </div>
 
@@ -156,26 +154,24 @@ export default function Content() {
               <h4 className="content-item-title">
                 <a href="https://eternaldurdles.com/" target="_blank">Eternal Durdles</a>
               </h4>
-              <span className="content-item-meta">Active throughout the Prewar window</span>
-              <p>Running weekly since 2016 and still going, then hosted by Zac Clark, Nathan Golia, and Phil Blechman &ndash; one of the format&rsquo;s longest-standing shows, with a back catalog stretching well beyond the Prewar window on either side.</p>
+              <p>Running weekly since 2016 and still going, then hosted by Zac Clark, Nathan Golia, and Phil Blechman &ndash; one of the format&rsquo;s longest-standing shows, with a back catalog stretching well beyond the Prewar period on either side.</p>
             </div>
 
             <div className="content-item">
               <h4 className="content-item-title">
                 <a href="https://podcasts.apple.com/us/podcast/the-dead-format-podcast/id1408349410" target="_blank">The Dead Format Podcast</a>
               </h4>
-              <span className="content-item-meta">Jul 5, 2018 &ndash; Apr 26, 2019 (launched the week of the ban)</span>
-              <p>Thomas Smiley and Ian McKeown&rsquo;s Legacy-focused show, launched just as the Prewar window opened.</p>
+              <p>Thomas Smiley and Ian McKeown&rsquo;s Legacy-focused show, launched just as the Prewar period began.</p>
             </div>
 
             <div className="content-item">
               <h4 className="content-item-title">
                 <a href="https://shoutengine.com/LegacysAllure/" target="_blank">Legacy&rsquo;s Allure</a>
               </h4>
-              <span className="content-item-meta">Jul 2017 &ndash; 2019, monthly (partially overlaps the Prewar window)</span>
               <p>
-                MTG Training Grounds&rsquo; educational series &ndash; deep dives on single cards and themes with
-                guest pros. Runs both before and after the Prewar window, but the subject matter is timeless.
+                MTG Training Grounds&rsquo; monthly educational series &ndash; deep
+                dives on single cards and themes with guest pros. The run extends before and after the Prewar period,
+                but the subject matter is timeless.
               </p>
             </div>
           </div>
@@ -183,16 +179,15 @@ export default function Content() {
 
         <details className="content-accordion-item">
           <summary className="content-accordion-question">
-            Other websites
+            Other content
             <span className="content-accordion-icon" aria-hidden="true"></span>
           </summary>
           <div className="content-accordion-answer">
             <div className="content-item">
               <h4 className="content-item-title">Thraben University</h4>
-              <span className="content-item-meta">Site active since 2016</span>
               <p>
                 Phil Gallagher&rsquo;s (ThrabenU) Death and Taxes resource &ndash; articles, matchup guides, and reference
-                pages for the deck, maintained continuously through the Prewar window and since. His YouTube channel
+                pages for the deck, maintained continuously through the Prewar period and since. His YouTube channel
                 carries extensive D&amp;T streaming and commentary from the period, alongside content before and after it.
               </p>
               <ul className="content-sublist">
@@ -215,10 +210,9 @@ export default function Content() {
 
             <div className="content-item">
               <h4 className="content-item-title">The EPIC Storm</h4>
-              <span className="content-item-meta">Site active since 2015</span>
               <p>
                 Bryant Cook&rsquo;s hub for Legacy Storm combo &ndash; strategy articles, matchup data, and a revolving
-                cast of contributors, maintained continuously through the Prewar window and since. His YouTube channel
+                cast of contributors, maintained continuously through the Prewar period and since. His YouTube channel
                 carries extensive Storm gameplay and commentary from the period, alongside content before and after it.
               </p>
               <ul className="content-sublist">
@@ -241,10 +235,9 @@ export default function Content() {
 
             <div className="content-item">
               <h4 className="content-item-title">Julian Knab (it&rsquo;s Julian)</h4>
-              <span className="content-item-meta">Channel active since 2009</span>
               <p>
                 The Everyday Eternal host&rsquo;s personal channel &ndash; Legacy Challenge and league footage, mostly
-                piloting Elves, plus brews and commentary. 
+                piloting Elves, plus brews and commentary.
               </p>
               <ul className="content-sublist">
                 <li>
@@ -259,9 +252,8 @@ export default function Content() {
 
             <div className="content-item">
               <h4 className="content-item-title">Brian Coval (BoshNRoll)</h4>
-              <span className="content-item-meta">Channel launched Dec 2018</span>
               <p>
-                Coval&rsquo;s channel launched mid-window and plays across Legacy, Vintage, Modern, and Pauper; the
+                Coval&rsquo;s channel launched in December 2018 and plays across Legacy, Vintage, Modern, and Pauper. The
                 clips below are its Legacy content from the period, occasionally with other formats mixed in.
               </p>
               <ul className="content-sublist">
