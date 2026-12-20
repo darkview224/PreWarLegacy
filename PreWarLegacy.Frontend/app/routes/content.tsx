@@ -164,18 +164,18 @@ export default function Content() {
               <h4 className="content-item-title">
                 <a href="https://podcasts.apple.com/us/podcast/the-dead-format-podcast/id1408349410" target="_blank">The Dead Format Podcast</a>
               </h4>
-              <span className="content-item-meta">Jul 5, 2018 &ndash; Apr 26, 2019 (launched the week of the ban)</span>
-              <p>Thomas Smiley and Ian McKeown&rsquo;s Legacy-focused show, launched just as the Prewar window opened.</p>
+              <span className="content-item-meta">Jul 5, 2018 &ndash; Apr 26, 2019</span>
+              <p>Thomas Smiley and Ian McKeown&rsquo;s Legacy-focused show, launched just as the Prewar period began.</p>
             </div>
 
             <div className="content-item">
               <h4 className="content-item-title">
                 <a href="https://shoutengine.com/LegacysAllure/" target="_blank">Legacy&rsquo;s Allure</a>
               </h4>
-              <span className="content-item-meta">Jul 2017 &ndash; 2019, monthly (partially overlaps the Prewar window)</span>
+              <span className="content-item-meta">Jul 2017 &ndash; 2019, monthly</span>
               <p>
                 MTG Training Grounds&rsquo; educational series &ndash; deep dives on single cards and themes with
-                guest pros. Runs both before and after the Prewar window, but the subject matter is timeless.
+                guest pros. Runs both before and after the Prewar period, but the subject matter is timeless.
               </p>
             </div>
           </div>
@@ -192,7 +192,7 @@ export default function Content() {
               <span className="content-item-meta">Site active since 2016</span>
               <p>
                 Phil Gallagher&rsquo;s (ThrabenU) Death and Taxes resource &ndash; articles, matchup guides, and reference
-                pages for the deck, maintained continuously through the Prewar window and since. His YouTube channel
+                pages for the deck, maintained continuously through the Prewar period and since. His YouTube channel
                 carries extensive D&amp;T streaming and commentary from the period, alongside content before and after it.
               </p>
               <ul className="content-sublist">
@@ -218,7 +218,7 @@ export default function Content() {
               <span className="content-item-meta">Site active since 2015</span>
               <p>
                 Bryant Cook&rsquo;s hub for Legacy Storm combo &ndash; strategy articles, matchup data, and a revolving
-                cast of contributors, maintained continuously through the Prewar window and since. His YouTube channel
+                cast of contributors, maintained continuously through the Prewar period and since. His YouTube channel
                 carries extensive Storm gameplay and commentary from the period, alongside content before and after it.
               </p>
               <ul className="content-sublist">
