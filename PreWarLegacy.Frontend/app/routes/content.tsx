@@ -169,7 +169,7 @@ export default function Content() {
                 <a href="https://shoutengine.com/LegacysAllure/" target="_blank">Legacy&rsquo;s Allure</a>
               </h4>
               <p>
-                MTG Training Grounds&rsquo; monthly educational series, which ran from July 2017 to 2019 &ndash; deep
+                MTG Training Grounds&rsquo; monthly educational series &ndash; deep
                 dives on single cards and themes with guest pros. The run extends before and after the Prewar period,
                 but the subject matter is timeless.
               </p>
