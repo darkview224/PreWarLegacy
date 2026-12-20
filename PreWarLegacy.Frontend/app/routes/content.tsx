@@ -183,7 +183,7 @@ export default function Content() {
 
         <details className="content-accordion-item">
           <summary className="content-accordion-question">
-            Other websites
+            Other content
             <span className="content-accordion-icon" aria-hidden="true"></span>
           </summary>
           <div className="content-accordion-answer">
@@ -244,7 +244,7 @@ export default function Content() {
               <span className="content-item-meta">Channel active since 2009</span>
               <p>
                 The Everyday Eternal host&rsquo;s personal channel &ndash; Legacy Challenge and league footage, mostly
-                piloting Elves, plus brews and commentary. 
+                piloting Elves, plus brews and commentary.
               </p>
               <ul className="content-sublist">
                 <li>
